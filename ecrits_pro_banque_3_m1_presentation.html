@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Présentation — Écrits professionnels 3 — banque : rédiger le mail du conseiller</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Écrits professionnels 3 · banque <span>/</span> Module 1</div><h1>Présentation de la journée</h1><p class="sous">Le mail du conseiller bancaire : choisir l'écrit, le structurer, le rendre clair</p>
+</div></header>
+<div class="wrap">
+
+<h2><span class="num">1 ·</span>Pourquoi le mail est au cœur du métier</h2>
+<div class="carte">
+<p>Confirmer un rendez-vous de crédit, lister les justificatifs d'une ouverture de compte, expliquer un frais, rassurer après une opposition : le conseiller bancaire écrit chaque jour. Le mail est son outil principal — à condition de savoir quand <b>ne pas</b> l'utiliser, car il n'est pas confidentiel.</p>
+<div class="enc"><span class="t">L'OBJECTIF DE LA JOURNÉE</span>Rédiger un mail de conseiller qui respecte les codes de l'écrit professionnel : le bon canal, un objectif clair, les six étapes, une forme lisible, des mots précis, une prise de congé adaptée.</div>
+</div>
+
+<h2><span class="num">2 ·</span>Le programme de la journée</h2>
+<div class="carte">
+<table><thead><tr><th>Module</th><th>Contenu</th><th>Durée indicative</th></tr></thead><tbody>
+<tr><td><b>1</b></td><td>Dictée n° 3 — une demande de crédit à la consommation — et synthèse</td><td class="n">40 min</td></tr>
+<tr><td><b>2</b></td><td>Choisir le bon écrit et identifier son objectif</td><td class="n">50 min</td></tr>
+<tr><td><b>3</b></td><td>Les six étapes d'un mail</td><td class="n">50 min</td></tr>
+<tr><td><b>4</b></td><td>Codes et conseils : destinataires, objet, pièce jointe, style positif</td><td class="n">1 h 10</td></tr>
+<tr><td><b>5</b></td><td>Des mots précis et des phrases légères</td><td class="n">50 min</td></tr>
+<tr><td><b>6</b></td><td>Structurer son mail et prendre congé</td><td class="n">50 min</td></tr>
+<tr><td><b>7</b></td><td>Évaluation de la journée, dont deux mails à rédiger</td><td class="n">50 min</td></tr>
+</tbody></table>
+<p style="font-size:14px;color:var(--gris-moyen)">Les modules sont à réaliser dans l'ordre. Les capsules vidéo présentent les règles ; les exemples et les exercices les appliquent à des situations bancaires.</p>
+</div>
+
+<h2><span class="num">3 ·</span>La banque que vous allez retrouver</h2>
+<div class="carte">
+<p>Comme en écrits professionnels 2, les situations s'appuient <b>uniquement sur ce que vous avez déjà vu</b> en IOBSP (journées 1 à 3) et en réglementation de la vente à distance : ouverture de compte et justificatifs, carte et opposition, prélèvements, frais, crédit à la consommation.</p>
+<div class="enc ci"><span class="t">CE QUE VOUS RÉUTILISEZ D'ÉCRITS PRO 2</span>Le futur pour s'engager, le conditionnel pour ce qui n'est pas acquis, le participe passé, la relecture en trois passes et le vocabulaire clair. Ils comptent aussi aujourd'hui.</div>
+</div>
+
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
